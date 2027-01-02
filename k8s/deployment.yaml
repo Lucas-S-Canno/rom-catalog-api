@@ -9,7 +9,7 @@ metadata:
 spec:
   # Single replica: Flyway runs on boot and there is no leader election. Bump only
   # after moving migrations to an initContainer/Job (see k8s/README.md).
-  replicas: 1
+  replicas: 0
   strategy:
     type: Recreate
   selector:

@@ -78,7 +78,7 @@ spec:
       volumes:
         - name: data
           persistentVolumeClaim:
-            claimName: minio-data
+            claimName: minio-data-local
 ---
 apiVersion: v1
 kind: Service

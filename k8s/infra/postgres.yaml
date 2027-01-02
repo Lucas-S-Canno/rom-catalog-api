@@ -81,7 +81,7 @@ spec:
       volumes:
         - name: data
           persistentVolumeClaim:
-            claimName: postgres-data
+            claimName: postgres-data-recovery
 ---
 apiVersion: v1
 kind: Service
