@@ -10,4 +10,3 @@ namespace: rom-catalog
 resources:
   - postgres.yaml
   - minio.yaml
-  - create-bucket-job.yaml
